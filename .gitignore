@@ -1,6 +1,7 @@
-# Build & Release outputs
+# Build, Portable runtime & Release outputs
 build/
 dist/
+Portable/
 release/
 *.zip
 *.7z
