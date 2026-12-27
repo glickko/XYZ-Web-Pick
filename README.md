@@ -2,7 +2,17 @@
 
 A zero-freeze, native **C++20 / Qt6** Windows URL router, browser picker, and clipboard link launcher built on the **XYZ-Project v4.0** portable architecture.
 
+<p align="center">
+  <img src="assets/showcase_hero.png" alt="XYZ Web Pick Showcase — Instant Link Picker and App Manager" width="100%" />
+</p>
+
 Unlike `.NET`/WPF browser pickers that cold-start on every click or hang on blocking URL lookups, **XYZ Web Pick** runs a lightweight warm tray daemon backed by overlapped Win32 Named Pipe IPC (`\\.\pipe\XYZ_WebPick_IPC_v1`) and performs all URL cleaning purely locally in microseconds.
+
+## Showcase
+
+| Instant Link Picker Popup | Apps, Domain Rules & System Manager |
+| :---: | :---: |
+| ![XYZ Web Pick Link Picker](assets/showcase_picker.png) | ![XYZ Web Pick Manager](assets/showcase_manager.png) |
 
 ## Highlights
 
