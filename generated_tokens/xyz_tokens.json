@@ -1,0 +1,296 @@
+{
+  "schema": "xyz-uiux-tokens/v4.0",
+  "source": "bg:background.png",
+  "seed_label": "Auto Chameleon (Storm Indigo)",
+  "matched_glickko_seed": {
+    "id": 10,
+    "slug": "storm-indigo",
+    "name": "Storm Indigo",
+    "hex": "#263256",
+    "luminance": 50.5
+  },
+  "hues": {
+    "h1_primary_deg": 233.2,
+    "h2_secondary_deg": 271.2
+  },
+  "luminance_rec601": {
+    "bg_abyss": 12.3,
+    "glass_veil": 14.3,
+    "card_glass": 19.4,
+    "input_well": 10.2,
+    "seed_core": 52.0,
+    "seed_core_hover": 63.0,
+    "seed_core_press": 42.3,
+    "rim_emissive": 168.1,
+    "rim_secondary": 157.8,
+    "text_primary": 235.2,
+    "text_secondary": 183.3,
+    "text_muted": 134.4,
+    "sem_on_core": 50.5,
+    "sem_on_rim": 169.4,
+    "sem_warn_core": 56.9,
+    "sem_warn_rim": 193.0,
+    "sem_err_core": 43.1,
+    "sem_err_rim": 153.8
+  },
+  "contrast_wcag": {
+    "text_primary_on_veil": 16.23,
+    "text_primary_on_card": 15.61,
+    "text_primary_on_core": 9.78,
+    "text_secondary_on_card": 9.29,
+    "rim_on_abyss": 8.21
+  },
+  "colors": {
+    "bg_abyss": "#0B0C11",
+    "glass_veil": "#0D0E13",
+    "card_glass": "#121319",
+    "input_well": "#090A0E",
+    "seed_core": "#212D8A",
+    "seed_core_hover": "#2636AF",
+    "seed_core_press": "#1C256B",
+    "rim_emissive": "#95A1FF",
+    "rim_secondary": "#BF7AFF",
+    "text_primary": "#E6ECF5",
+    "text_secondary": "#AEB8CC",
+    "text_muted": "#7D879C",
+    "sem_on_core": "#12442E",
+    "sem_on_rim": "#4ADE95",
+    "sem_warn_core": "#523410",
+    "sem_warn_rim": "#FFB84D",
+    "sem_err_core": "#581622",
+    "sem_err_rim": "#FF6B81"
+  },
+  "rgb": {
+    "bg_abyss": [
+      11,
+      12,
+      17
+    ],
+    "glass_veil": [
+      13,
+      14,
+      19
+    ],
+    "card_glass": [
+      18,
+      19,
+      25
+    ],
+    "input_well": [
+      9,
+      10,
+      14
+    ],
+    "seed_core": [
+      33,
+      45,
+      138
+    ],
+    "seed_core_hover": [
+      38,
+      54,
+      175
+    ],
+    "seed_core_press": [
+      28,
+      37,
+      107
+    ],
+    "rim_emissive": [
+      149,
+      161,
+      255
+    ],
+    "rim_secondary": [
+      191,
+      122,
+      255
+    ],
+    "text_primary": [
+      230,
+      236,
+      245
+    ],
+    "text_secondary": [
+      174,
+      184,
+      204
+    ],
+    "text_muted": [
+      125,
+      135,
+      156
+    ],
+    "sem_on_core": [
+      18,
+      68,
+      46
+    ],
+    "sem_on_rim": [
+      74,
+      222,
+      149
+    ],
+    "sem_warn_core": [
+      82,
+      52,
+      16
+    ],
+    "sem_warn_rim": [
+      255,
+      184,
+      77
+    ],
+    "sem_err_core": [
+      88,
+      22,
+      34
+    ],
+    "sem_err_rim": [
+      255,
+      107,
+      129
+    ]
+  },
+  "rgba": {
+    "glass_veil": "rgba(13, 14, 19, 0.85)",
+    "card_glass": "rgba(18, 19, 25, 0.62)",
+    "input_well": "rgba(9, 10, 14, 0.78)",
+    "seed_core_soft": "rgba(33, 45, 138, 0.42)",
+    "rim_border": "rgba(149, 161, 255, 0.55)",
+    "rim_glow": "rgba(149, 161, 255, 0.24)",
+    "rim2_glow": "rgba(191, 122, 255, 0.18)",
+    "hairline": "rgba(255, 255, 255, 0.10)"
+  },
+  "deepglow_preset": {
+    "plugin": "Deep Glow / Deep Glow 2 (PEDG2)",
+    "threshold_pct": 75,
+    "threshold_smooth_pct": 12,
+    "radius": 180,
+    "exposure": 1.1,
+    "aspect_ratio": 1.2,
+    "chromatic_aberration": 1.4
+  },
+  "glickko_palette": [
+    {
+      "id": 1,
+      "slug": "crimson-velvet",
+      "name": "Crimson Velvet",
+      "hex": "#601426",
+      "rgb": [
+        96,
+        20,
+        38
+      ],
+      "L": 44.8
+    },
+    {
+      "id": 2,
+      "slug": "midnight-navy",
+      "name": "Midnight Navy",
+      "hex": "#143066",
+      "rgb": [
+        20,
+        48,
+        102
+      ],
+      "L": 45.8
+    },
+    {
+      "id": 3,
+      "slug": "deep-jade",
+      "name": "Deep Jade",
+      "hex": "#124836",
+      "rgb": [
+        18,
+        72,
+        54
+      ],
+      "L": 53.8
+    },
+    {
+      "id": 4,
+      "slug": "obsidian-violet",
+      "name": "Obsidian Violet",
+      "hex": "#441C5A",
+      "rgb": [
+        68,
+        28,
+        90
+      ],
+      "L": 47.0
+    },
+    {
+      "id": 5,
+      "slug": "rust-ember",
+      "name": "Rust Ember",
+      "hex": "#622A16",
+      "rgb": [
+        98,
+        42,
+        22
+      ],
+      "L": 56.5
+    },
+    {
+      "id": 6,
+      "slug": "abyssal-teal",
+      "name": "Abyssal Teal",
+      "hex": "#124052",
+      "rgb": [
+        18,
+        64,
+        82
+      ],
+      "L": 52.3
+    },
+    {
+      "id": 7,
+      "slug": "wine-mulberry",
+      "name": "Wine Mulberry",
+      "hex": "#52183A",
+      "rgb": [
+        82,
+        24,
+        58
+      ],
+      "L": 45.2
+    },
+    {
+      "id": 8,
+      "slug": "forest-moss",
+      "name": "Forest Moss",
+      "hex": "#1C4422",
+      "rgb": [
+        28,
+        68,
+        34
+      ],
+      "L": 52.2
+    },
+    {
+      "id": 9,
+      "slug": "dark-bronze",
+      "name": "Dark Bronze",
+      "hex": "#543612",
+      "rgb": [
+        84,
+        54,
+        18
+      ],
+      "L": 58.9
+    },
+    {
+      "id": 10,
+      "slug": "storm-indigo",
+      "name": "Storm Indigo",
+      "hex": "#263256",
+      "rgb": [
+        38,
+        50,
+        86
+      ],
+      "L": 50.5
+    }
+  ]
+}
